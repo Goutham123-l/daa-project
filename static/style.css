@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #1e1e2f; /* fallback dark color */
+  color: #e0e0e0;
+  background-image: url("https://www.telit.com/wp-content/uploads/2024/12/tracking-639x400.jpg"); /* user provided image */
+  background-size: cover;       /* make it fill the screen */
+  background-position: center;  /* center the image */
+  background-attachment: fixed; /* keep it fixed while scrolling */
+}
+
+
+header {
+  background: linear-gradient(90deg, #0078d7, #00b894, #e17055);
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+#controls {
+  margin: 20px auto;
+  width: 400px;
+  background: #2c2c3a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+#controls input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: #3a3a4d;
+  color: #e0e0e0;
+}
+
+#controls textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: #3a3a4d;
+  color: #e0e0e0;
+  resize: none;          /* prevents awkward resizing */
+  min-height: 100px;     /* fits nicely without being too tall */
+  box-sizing: border-box; /* ensures padding doesn’t break layout */
+  font-family: "Segoe UI", sans-serif;
+}
+
+#controls button {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #0078d7, #6c5ce7, #00cec9);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+#controls button:hover {
+  background: linear-gradient(90deg, #005a9e, #341f97, #0984e3);
+}
+
+#mapPreview {
+  margin-top: 10px;
+  max-width: 100%;
+  max-height: 300px;
+  border: 2px solid #6c5ce7;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#mapPreview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#resultColumn {
+  margin-top: 20px;
+  padding: 10px;
+  border: 2px solid #00cec9;
+  border-radius: 8px;
+  background: #2c2c3a;
+}
+
+#resultColumn h3 {
+  margin: 0 0 10px;
+  color: #00cec9;
+}
+
+#edgeSection {
+  margin: 20px auto;
+  width: 400px;
+  background: #2c2c3a;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+#edgeSection label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #00cec9;
+}
+
+#edgeSection textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: #3a3a4d;
+  color: #e0e0e0;
+  resize: none;
+  min-height: 100px;
+  box-sizing: border-box;
+}

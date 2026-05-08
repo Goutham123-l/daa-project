@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shortest Path Finder</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>🗺️ Shortest Path Finder</header>
+
+  <div id="controls">
+    <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+      <input type="text" id="start" placeholder="Starting node">
+      <input type="text" id="end" placeholder="Destination node">
+    </div>
+
+   <label for="edgeInput" style="color: #00cec9; font-weight: bold; display: block; margin-bottom: 5px;">Enter Edges:</label>
+<textarea id="edgeInput" rows="8" placeholder="Enter nodes and edges (e.g., A B 4, one per line)"></textarea>
+
+    <!-- Column for shortest path result -->
+    <div id="resultColumn">
+      <h3>Shortest Path Result</h3>
+      <div id="result"></div>
+    </div>
+
+    <button onclick="findShortestPath()">Find Shortest Path</button>
+    <button onclick="resetAll()">Reset</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
